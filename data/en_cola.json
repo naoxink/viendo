@@ -39,102 +39,6 @@
         "viendo_con_alguien": false
     },
     {
-        "id": 321,
-        "titulo": "Fargo",
-        "anio": 2014,
-        "visto_en": null,
-        "temporada": null,
-        "capitulo": null,
-        "pendiente": false,
-        "nota": null,
-        "tvdb_id": 269613,
-        "imdb_id": null,
-        "acumulados": 51,
-        "image_url": "https://artworks.thetvdb.com/banners/posters/269613-3.jpg",
-        "poster_path": "posters/269613_Fargo.jpg",
-        "notas": null,
-        "estado_final": "false",
-        "duracion_media": 52,
-        "capitulos_por_temporada": {
-            "1": 10,
-            "2": 10,
-            "3": 10,
-            "4": 11,
-            "5": 10
-        },
-        "created_at": "2026-07-27T11:12:59.708047+00:00",
-        "estado": "en_cola",
-        "proxima_fecha": null,
-        "rewatch": null,
-        "veces": null,
-        "slow_mode": false,
-        "ultimo_capitulo_visto_en": null,
-        "fechas_episodios": {
-            "1": {
-                "1": "2014-04-15",
-                "2": "2014-04-22",
-                "3": "2014-04-29",
-                "4": "2014-05-06",
-                "5": "2014-05-13",
-                "6": "2014-05-20",
-                "7": "2014-05-27",
-                "8": "2014-06-03",
-                "9": "2014-06-10",
-                "10": "2014-06-17"
-            },
-            "2": {
-                "1": "2015-10-12",
-                "2": "2015-10-19",
-                "3": "2015-10-26",
-                "4": "2015-11-02",
-                "5": "2015-11-09",
-                "6": "2015-11-16",
-                "7": "2015-11-23",
-                "8": "2015-11-30",
-                "9": "2015-12-07",
-                "10": "2015-12-14"
-            },
-            "3": {
-                "1": "2017-04-19",
-                "2": "2017-04-26",
-                "3": "2017-05-03",
-                "4": "2017-05-10",
-                "5": "2017-05-17",
-                "6": "2017-05-24",
-                "7": "2017-05-31",
-                "8": "2017-06-07",
-                "9": "2017-06-14",
-                "10": "2017-06-21"
-            },
-            "4": {
-                "1": "2020-09-27",
-                "2": "2020-09-27",
-                "3": "2020-10-04",
-                "4": "2020-10-11",
-                "5": "2020-10-18",
-                "6": "2020-10-25",
-                "7": "2020-11-01",
-                "8": "2020-11-08",
-                "9": "2020-11-15",
-                "10": "2020-11-22",
-                "11": "2020-11-29"
-            },
-            "5": {
-                "1": "2023-11-21",
-                "2": "2023-11-21",
-                "3": "2023-11-28",
-                "4": "2023-12-05",
-                "5": "2023-12-12",
-                "6": "2023-12-19",
-                "7": "2023-12-26",
-                "8": "2024-01-02",
-                "9": "2024-01-09",
-                "10": "2024-01-16"
-            }
-        },
-        "viendo_con_alguien": false
-    },
-    {
         "id": 361,
         "titulo": "Merlí",
         "anio": 2015,
@@ -504,7 +408,7 @@
         "image_url": "https://artworks.thetvdb.com/banners/posters/5d007d3a5ce48.jpg",
         "poster_path": "posters/328092_Snowfall.jpg",
         "notas": null,
-        "estado_final": null,
+        "estado_final": "Ended",
         "duracion_media": 46,
         "capitulos_por_temporada": {
             "1": 10,
@@ -598,6 +502,102 @@
         "viendo_con_alguien": false
     },
     {
+        "id": 321,
+        "titulo": "Fargo",
+        "anio": 2014,
+        "visto_en": null,
+        "temporada": null,
+        "capitulo": null,
+        "pendiente": false,
+        "nota": null,
+        "tvdb_id": 269613,
+        "imdb_id": null,
+        "acumulados": 51,
+        "image_url": "https://artworks.thetvdb.com/banners/posters/269613-3.jpg",
+        "poster_path": "posters/269613_Fargo.jpg",
+        "notas": null,
+        "estado_final": "Ended",
+        "duracion_media": 52,
+        "capitulos_por_temporada": {
+            "1": 10,
+            "2": 10,
+            "3": 10,
+            "4": 11,
+            "5": 10
+        },
+        "created_at": "2026-07-27T11:12:59.708047+00:00",
+        "estado": "en_cola",
+        "proxima_fecha": null,
+        "rewatch": null,
+        "veces": null,
+        "slow_mode": false,
+        "ultimo_capitulo_visto_en": null,
+        "fechas_episodios": {
+            "1": {
+                "1": "2014-04-15",
+                "2": "2014-04-22",
+                "3": "2014-04-29",
+                "4": "2014-05-06",
+                "5": "2014-05-13",
+                "6": "2014-05-20",
+                "7": "2014-05-27",
+                "8": "2014-06-03",
+                "9": "2014-06-10",
+                "10": "2014-06-17"
+            },
+            "2": {
+                "1": "2015-10-12",
+                "2": "2015-10-19",
+                "3": "2015-10-26",
+                "4": "2015-11-02",
+                "5": "2015-11-09",
+                "6": "2015-11-16",
+                "7": "2015-11-23",
+                "8": "2015-11-30",
+                "9": "2015-12-07",
+                "10": "2015-12-14"
+            },
+            "3": {
+                "1": "2017-04-19",
+                "2": "2017-04-26",
+                "3": "2017-05-03",
+                "4": "2017-05-10",
+                "5": "2017-05-17",
+                "6": "2017-05-24",
+                "7": "2017-05-31",
+                "8": "2017-06-07",
+                "9": "2017-06-14",
+                "10": "2017-06-21"
+            },
+            "4": {
+                "1": "2020-09-27",
+                "2": "2020-09-27",
+                "3": "2020-10-04",
+                "4": "2020-10-11",
+                "5": "2020-10-18",
+                "6": "2020-10-25",
+                "7": "2020-11-01",
+                "8": "2020-11-08",
+                "9": "2020-11-15",
+                "10": "2020-11-22",
+                "11": "2020-11-29"
+            },
+            "5": {
+                "1": "2023-11-21",
+                "2": "2023-11-21",
+                "3": "2023-11-28",
+                "4": "2023-12-05",
+                "5": "2023-12-12",
+                "6": "2023-12-19",
+                "7": "2023-12-26",
+                "8": "2024-01-02",
+                "9": "2024-01-09",
+                "10": "2024-01-16"
+            }
+        },
+        "viendo_con_alguien": false
+    },
+    {
         "id": 357,
         "titulo": "Represalias",
         "anio": 2016,
@@ -612,7 +612,7 @@
         "image_url": "https://artworks.thetvdb.com/banners/posters/307861-1.jpg",
         "poster_path": "posters/307861_Represalias.jpg",
         "notas": null,
-        "estado_final": null,
+        "estado_final": "Ended",
         "duracion_media": 59,
         "capitulos_por_temporada": {
             "1": 4
@@ -630,6 +630,51 @@
                 "2": "2016-08-30",
                 "3": "2016-09-06",
                 "4": "2016-09-13"
+            }
+        },
+        "viendo_con_alguien": false
+    },
+    {
+        "id": 375,
+        "titulo": "Highschool of the Dead",
+        "anio": 2010,
+        "visto_en": null,
+        "temporada": 1,
+        "capitulo": 0,
+        "pendiente": true,
+        "nota": null,
+        "tvdb_id": 171591,
+        "imdb_id": "tt1685401",
+        "acumulados": 11,
+        "image_url": "https://artworks.thetvdb.com/banners/posters/171591-9.jpg",
+        "poster_path": "posters/171591_Highschool_of_the_Dead.jpg",
+        "notas": null,
+        "estado_final": "Ended",
+        "duracion_media": 23,
+        "capitulos_por_temporada": {
+            "1": 12
+        },
+        "created_at": "2026-11-26T12:14:39.561855+00:00",
+        "estado": "en_cola",
+        "proxima_fecha": null,
+        "rewatch": null,
+        "veces": null,
+        "slow_mode": false,
+        "ultimo_capitulo_visto_en": null,
+        "fechas_episodios": {
+            "1": {
+                "1": "2010-07-05",
+                "2": "2010-07-12",
+                "3": "2010-07-19",
+                "4": "2010-07-26",
+                "5": "2010-08-02",
+                "6": "2010-08-09",
+                "7": "2010-08-16",
+                "8": "2010-08-23",
+                "9": "2010-08-30",
+                "10": "2010-09-06",
+                "11": "2010-09-13",
+                "12": "2010-09-20"
             }
         },
         "viendo_con_alguien": false
@@ -674,6 +719,98 @@
         "viendo_con_alguien": false
     },
     {
+        "id": 377,
+        "titulo": "El problema de los 3 cuerpos",
+        "anio": 2024,
+        "visto_en": 2026,
+        "temporada": 1,
+        "capitulo": 8,
+        "pendiente": true,
+        "nota": null,
+        "tvdb_id": 411959,
+        "imdb_id": "tt13016388",
+        "acumulados": 7,
+        "image_url": "https://artworks.thetvdb.com/banners/v4/series/411959/posters/68330f13e1538.jpg",
+        "poster_path": "posters/411959_El_problema_de_los_3_cuerpos.jpg",
+        "notas": null,
+        "estado_final": null,
+        "duracion_media": 55,
+        "capitulos_por_temporada": {
+            "1": 8,
+            "2": 6
+        },
+        "created_at": "2026-11-27T06:56:47.573109+00:00",
+        "estado": "en_cola",
+        "proxima_fecha": null,
+        "rewatch": null,
+        "veces": null,
+        "slow_mode": false,
+        "ultimo_capitulo_visto_en": null,
+        "fechas_episodios": {
+            "1": {
+                "1": "2024-03-21",
+                "2": "2024-03-21",
+                "3": "2024-03-21",
+                "4": "2024-03-21",
+                "5": "2024-03-21",
+                "6": "2024-03-21",
+                "7": "2024-03-21",
+                "8": "2024-03-21"
+            },
+            "2": {
+                "1": "2027-01-14",
+                "2": "2027-01-14",
+                "3": "2027-01-14",
+                "4": "2027-01-14",
+                "5": "2027-01-14",
+                "6": "2027-01-14"
+            }
+        },
+        "viendo_con_alguien": false
+    },
+    {
+        "id": 378,
+        "titulo": "The Shards",
+        "anio": 2026,
+        "visto_en": null,
+        "temporada": 1,
+        "capitulo": 0,
+        "pendiente": true,
+        "nota": null,
+        "tvdb_id": 450799,
+        "imdb_id": "tt27543562",
+        "acumulados": 8,
+        "image_url": "https://artworks.thetvdb.com/banners/v4/series/450799/posters/6a7466e4708fb.jpg",
+        "poster_path": "posters/450799_The_Shards.jpg",
+        "notas": null,
+        "estado_final": null,
+        "duracion_media": 46,
+        "capitulos_por_temporada": {
+            "1": 9
+        },
+        "created_at": "2026-11-27T07:20:07.927652+00:00",
+        "estado": "en_cola",
+        "proxima_fecha": null,
+        "rewatch": null,
+        "veces": null,
+        "slow_mode": false,
+        "ultimo_capitulo_visto_en": null,
+        "fechas_episodios": {
+            "1": {
+                "1": "2026-08-05",
+                "2": "2026-08-05",
+                "3": "2026-08-12",
+                "4": "2026-08-12",
+                "5": "2026-08-19",
+                "6": "2026-08-26",
+                "7": "2026-08-26",
+                "8": "2026-09-02",
+                "9": "2026-09-09"
+            }
+        },
+        "viendo_con_alguien": false
+    },
+    {
         "id": 371,
         "titulo": "Monstruos de Cracovia",
         "anio": 2022,
@@ -688,7 +825,7 @@
         "image_url": "https://artworks.thetvdb.com/banners/v4/series/414616/posters/65c7ac8061749.jpg",
         "poster_path": "posters/414616_Monstruos_de_Cracovia.jpg",
         "notas": null,
-        "estado_final": null,
+        "estado_final": "Ended",
         "duracion_media": 53,
         "capitulos_por_temporada": {
             "1": 8
