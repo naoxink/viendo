@@ -1820,6 +1820,93 @@
         "viendo_con_alguien": false
     },
     {
+        "id": 378,
+        "titulo": "The Shards",
+        "anio": 2026,
+        "visto_en": 2026,
+        "temporada": 1,
+        "capitulo": 5,
+        "pendiente": true,
+        "nota": null,
+        "tvdb_id": 450799,
+        "imdb_id": "tt27543562",
+        "acumulados": 8,
+        "image_url": "https://artworks.thetvdb.com/banners/v4/series/450799/posters/6a7466e4708fb.jpg",
+        "poster_path": "posters/450799_The_Shards.jpg",
+        "notas": null,
+        "estado_final": null,
+        "duracion_media": 46,
+        "capitulos_por_temporada": {
+            "1": 9
+        },
+        "created_at": "2026-11-27T07:20:07.927652+00:00",
+        "estado": "dropeadas",
+        "proxima_fecha": null,
+        "rewatch": null,
+        "veces": null,
+        "slow_mode": false,
+        "ultimo_capitulo_visto_en": "2026-12-10T08:38:49.468+00:00",
+        "fechas_episodios": {
+            "1": {
+                "1": "2026-08-05",
+                "2": "2026-08-05",
+                "3": "2026-08-12",
+                "4": "2026-08-12",
+                "5": "2026-08-19",
+                "6": "2026-08-26",
+                "7": "2026-08-26",
+                "8": "2026-09-02",
+                "9": "2026-09-09"
+            }
+        },
+        "viendo_con_alguien": false
+    },
+    {
+        "id": 368,
+        "titulo": "Dragon Ball Super: Beerus",
+        "anio": 2026,
+        "visto_en": 2026,
+        "temporada": 1,
+        "capitulo": 8,
+        "pendiente": true,
+        "nota": null,
+        "tvdb_id": 473154,
+        "imdb_id": "tt39395275",
+        "acumulados": 1,
+        "image_url": "https://artworks.thetvdb.com/banners/v4/series/473154/posters/697e6d2231292.jpg",
+        "poster_path": "posters/473154_Dragon_Ball_Super_Beerus.jpg",
+        "notas": null,
+        "estado_final": null,
+        "duracion_media": 23,
+        "capitulos_por_temporada": {
+            "1": 12
+        },
+        "created_at": "2026-10-23T05:09:38.811016+00:00",
+        "estado": "dropeadas",
+        "proxima_fecha": null,
+        "rewatch": null,
+        "veces": null,
+        "slow_mode": false,
+        "ultimo_capitulo_visto_en": "2026-12-01T13:43:29.301+00:00",
+        "fechas_episodios": {
+            "1": {
+                "1": "2026-10-11",
+                "2": "2026-10-18",
+                "3": "2026-10-25",
+                "4": "2026-11-01",
+                "5": "2026-11-08",
+                "6": "2026-11-15",
+                "7": "2026-11-22",
+                "8": "2026-11-29",
+                "9": "2026-12-06",
+                "10": "2026-12-13",
+                "11": "2026-12-20",
+                "12": "2026-12-27"
+            }
+        },
+        "viendo_con_alguien": false
+    },
+    {
         "id": 373,
         "titulo": "Dime Tu Nombre",
         "anio": 2025,

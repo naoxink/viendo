@@ -1333,45 +1333,6 @@
         "viendo_con_alguien": false
     },
     {
-        "id": 349,
-        "titulo": "Olivia",
-        "anio": 2026,
-        "visto_en": null,
-        "temporada": 1,
-        "capitulo": 6,
-        "pendiente": true,
-        "nota": "5/10",
-        "tvdb_id": 479438,
-        "imdb_id": "tt38629193",
-        "acumulados": 5,
-        "image_url": "https://artworks.thetvdb.com/banners/v4/series/479438/posters/6a3ca597bff9d.jpg",
-        "poster_path": "posters/479438_Olivia.jpg",
-        "notas": "Muy familiar, no es demasiado graciosa pero está entretenida. Muy ñoña.",
-        "estado_final": null,
-        "duracion_media": 0,
-        "capitulos_por_temporada": {
-            "1": 6
-        },
-        "created_at": "2026-08-24T17:46:11.556284+00:00",
-        "estado": "completadas",
-        "proxima_fecha": null,
-        "rewatch": null,
-        "veces": null,
-        "slow_mode": false,
-        "ultimo_capitulo_visto_en": "2026-08-28T06:26:20.125+00:00",
-        "fechas_episodios": {
-            "1": {
-                "1": "2026-07-01",
-                "2": "2026-07-01",
-                "3": "2026-07-01",
-                "4": "2026-07-01",
-                "5": "2026-07-01",
-                "6": "2026-07-01"
-            }
-        },
-        "viendo_con_alguien": false
-    },
-    {
         "id": 341,
         "titulo": "S.W.A.T. Exiles",
         "anio": 2026,
@@ -1410,6 +1371,45 @@
                 "8": "2026-11-13",
                 "9": "2026-11-20",
                 "10": "2026-11-27"
+            }
+        },
+        "viendo_con_alguien": false
+    },
+    {
+        "id": 349,
+        "titulo": "Olivia",
+        "anio": 2026,
+        "visto_en": null,
+        "temporada": 1,
+        "capitulo": 6,
+        "pendiente": true,
+        "nota": "5/10",
+        "tvdb_id": 479438,
+        "imdb_id": "tt38629193",
+        "acumulados": 5,
+        "image_url": "https://artworks.thetvdb.com/banners/v4/series/479438/posters/6a3ca597bff9d.jpg",
+        "poster_path": "posters/479438_Olivia.jpg",
+        "notas": "Muy familiar, no es demasiado graciosa pero está entretenida. Muy ñoña.",
+        "estado_final": null,
+        "duracion_media": 0,
+        "capitulos_por_temporada": {
+            "1": 6
+        },
+        "created_at": "2026-08-24T17:46:11.556284+00:00",
+        "estado": "completadas",
+        "proxima_fecha": null,
+        "rewatch": null,
+        "veces": null,
+        "slow_mode": false,
+        "ultimo_capitulo_visto_en": "2026-08-28T06:26:20.125+00:00",
+        "fechas_episodios": {
+            "1": {
+                "1": "2026-07-01",
+                "2": "2026-07-01",
+                "3": "2026-07-01",
+                "4": "2026-07-01",
+                "5": "2026-07-01",
+                "6": "2026-07-01"
             }
         },
         "viendo_con_alguien": false
@@ -5748,6 +5748,47 @@
                 "14": "2013-09-15",
                 "15": "2013-09-22",
                 "16": "2013-09-29"
+            }
+        },
+        "viendo_con_alguien": false
+    },
+    {
+        "id": 379,
+        "titulo": "Alien: Planeta Tierra",
+        "anio": 2025,
+        "visto_en": 2026,
+        "temporada": 1,
+        "capitulo": 2,
+        "pendiente": true,
+        "nota": "7/10",
+        "tvdb_id": 458912,
+        "imdb_id": "tt13623632",
+        "acumulados": 7,
+        "image_url": "https://artworks.thetvdb.com/banners/v4/series/458912/posters/6824741cf2136.jpg",
+        "poster_path": "posters/458912_Alien_Planeta_Tierra.jpg",
+        "notas": null,
+        "estado_final": null,
+        "duracion_media": 56,
+        "capitulos_por_temporada": {
+            "1": 8
+        },
+        "created_at": "2026-12-10T23:31:42.716268+00:00",
+        "estado": "completadas",
+        "proxima_fecha": null,
+        "rewatch": true,
+        "veces": null,
+        "slow_mode": false,
+        "ultimo_capitulo_visto_en": "2026-12-11T08:44:58.211+00:00",
+        "fechas_episodios": {
+            "1": {
+                "1": "2025-08-12",
+                "2": "2025-08-12",
+                "3": "2025-08-19",
+                "4": "2025-08-26",
+                "5": "2025-09-02",
+                "6": "2025-09-09",
+                "7": "2025-09-16",
+                "8": "2025-09-23"
             }
         },
         "viendo_con_alguien": false

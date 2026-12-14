@@ -1,5 +1,51 @@
 [
     {
+        "id": 383,
+        "titulo": "Constantine",
+        "anio": 2014,
+        "visto_en": null,
+        "temporada": 1,
+        "capitulo": 0,
+        "pendiente": true,
+        "nota": null,
+        "tvdb_id": 273690,
+        "imdb_id": "tt3489184",
+        "acumulados": 12,
+        "image_url": "https://artworks.thetvdb.com/banners/posters/273690-3.jpg",
+        "poster_path": null,
+        "notas": null,
+        "estado_final": "Ended",
+        "duracion_media": 43,
+        "capitulos_por_temporada": {
+            "1": 13
+        },
+        "created_at": "2026-12-14T11:31:11.763803+00:00",
+        "estado": "en_cola",
+        "proxima_fecha": null,
+        "rewatch": null,
+        "veces": null,
+        "slow_mode": false,
+        "ultimo_capitulo_visto_en": null,
+        "fechas_episodios": {
+            "1": {
+                "1": "2014-10-24",
+                "2": "2014-10-31",
+                "3": "2014-11-07",
+                "4": "2014-11-14",
+                "5": "2014-11-21",
+                "6": "2014-11-28",
+                "7": "2014-12-05",
+                "8": "2014-12-12",
+                "9": "2015-01-16",
+                "10": "2015-01-23",
+                "11": "2015-01-30",
+                "12": "2015-02-06",
+                "13": "2015-02-13"
+            }
+        },
+        "viendo_con_alguien": false
+    },
+    {
         "id": 358,
         "titulo": "El caballero de los siete reinos",
         "anio": 2026,
@@ -34,6 +80,118 @@
                 "4": "2026-02-08",
                 "5": "2026-02-15",
                 "6": "2026-02-22"
+            }
+        },
+        "viendo_con_alguien": false
+    },
+    {
+        "id": 384,
+        "titulo": "El Exorcista",
+        "anio": 2016,
+        "visto_en": null,
+        "temporada": 1,
+        "capitulo": 0,
+        "pendiente": true,
+        "nota": null,
+        "tvdb_id": 311816,
+        "imdb_id": "tt5368542",
+        "acumulados": 19,
+        "image_url": "https://artworks.thetvdb.com/banners/posters/311816-1.jpg",
+        "poster_path": null,
+        "notas": null,
+        "estado_final": "Ended",
+        "duracion_media": 45,
+        "capitulos_por_temporada": {
+            "1": 10,
+            "2": 10
+        },
+        "created_at": "2026-12-14T11:33:09.840064+00:00",
+        "estado": "en_cola",
+        "proxima_fecha": null,
+        "rewatch": null,
+        "veces": null,
+        "slow_mode": false,
+        "ultimo_capitulo_visto_en": null,
+        "fechas_episodios": {
+            "1": {
+                "1": "2016-09-23",
+                "2": "2016-09-30",
+                "3": "2016-10-07",
+                "4": "2016-10-14",
+                "5": "2016-10-21",
+                "6": "2016-11-04",
+                "7": "2016-11-11",
+                "8": "2016-11-18",
+                "9": "2016-12-09",
+                "10": "2016-12-16"
+            },
+            "2": {
+                "1": "2017-09-29",
+                "2": "2017-10-06",
+                "3": "2017-10-13",
+                "4": "2017-10-20",
+                "5": "2017-11-03",
+                "6": "2017-11-10",
+                "7": "2017-11-17",
+                "8": "2017-12-01",
+                "9": "2017-12-08",
+                "10": "2017-12-15"
+            }
+        },
+        "viendo_con_alguien": false
+    },
+    {
+        "id": 385,
+        "titulo": "Outcast",
+        "anio": 2016,
+        "visto_en": null,
+        "temporada": 1,
+        "capitulo": 0,
+        "pendiente": true,
+        "nota": null,
+        "tvdb_id": 298085,
+        "imdb_id": "tt4229954",
+        "acumulados": 19,
+        "image_url": "https://artworks.thetvdb.com/banners/posters/298085-2.jpg",
+        "poster_path": null,
+        "notas": null,
+        "estado_final": "Ended",
+        "duracion_media": 48,
+        "capitulos_por_temporada": {
+            "1": 10,
+            "2": 10
+        },
+        "created_at": "2026-12-14T11:33:57.868934+00:00",
+        "estado": "en_cola",
+        "proxima_fecha": null,
+        "rewatch": null,
+        "veces": null,
+        "slow_mode": false,
+        "ultimo_capitulo_visto_en": null,
+        "fechas_episodios": {
+            "1": {
+                "1": "2016-06-03",
+                "2": "2016-06-10",
+                "3": "2016-06-17",
+                "4": "2016-06-24",
+                "5": "2016-07-08",
+                "6": "2016-07-15",
+                "7": "2016-07-22",
+                "8": "2016-07-29",
+                "9": "2016-08-05",
+                "10": "2016-08-12"
+            },
+            "2": {
+                "1": "2018-07-20",
+                "2": "2018-07-27",
+                "3": "2018-08-03",
+                "4": "2018-08-10",
+                "5": "2018-08-17",
+                "6": "2018-08-24",
+                "7": "2018-08-31",
+                "8": "2018-09-07",
+                "9": "2018-09-14",
+                "10": "2018-09-21"
             }
         },
         "viendo_con_alguien": false
@@ -886,6 +1044,113 @@
                 "8": "2020-06-18",
                 "9": "2020-06-18",
                 "10": "2020-06-18"
+            }
+        },
+        "viendo_con_alguien": false
+    },
+    {
+        "id": 381,
+        "titulo": "KAOS",
+        "anio": 2024,
+        "visto_en": null,
+        "temporada": 1,
+        "capitulo": 0,
+        "pendiente": true,
+        "nota": null,
+        "tvdb_id": 365700,
+        "imdb_id": "tt8550732",
+        "acumulados": 7,
+        "image_url": "https://artworks.thetvdb.com/banners/v4/series/365700/posters/66e4b5c3327bf.jpg",
+        "poster_path": null,
+        "notas": null,
+        "estado_final": "Ended",
+        "duracion_media": 50,
+        "capitulos_por_temporada": {
+            "1": 8
+        },
+        "created_at": "2026-12-14T11:26:10.641524+00:00",
+        "estado": "en_cola",
+        "proxima_fecha": null,
+        "rewatch": null,
+        "veces": null,
+        "slow_mode": false,
+        "ultimo_capitulo_visto_en": null,
+        "fechas_episodios": {
+            "1": {
+                "1": "2024-08-29",
+                "2": "2024-08-29",
+                "3": "2024-08-29",
+                "4": "2024-08-29",
+                "5": "2024-08-29",
+                "6": "2024-08-29",
+                "7": "2024-08-29",
+                "8": "2024-08-29"
+            }
+        },
+        "viendo_con_alguien": false
+    },
+    {
+        "id": 382,
+        "titulo": "Penny Dreadful",
+        "anio": 2014,
+        "visto_en": null,
+        "temporada": 1,
+        "capitulo": 0,
+        "pendiente": true,
+        "nota": null,
+        "tvdb_id": 265766,
+        "imdb_id": "tt2628232",
+        "acumulados": 26,
+        "image_url": "https://artworks.thetvdb.com/banners/posters/265766-3.jpg",
+        "poster_path": null,
+        "notas": null,
+        "estado_final": "Ended",
+        "duracion_media": 55,
+        "capitulos_por_temporada": {
+            "1": 8,
+            "2": 10,
+            "3": 9
+        },
+        "created_at": "2026-12-14T11:30:10.649675+00:00",
+        "estado": "en_cola",
+        "proxima_fecha": null,
+        "rewatch": null,
+        "veces": null,
+        "slow_mode": false,
+        "ultimo_capitulo_visto_en": null,
+        "fechas_episodios": {
+            "1": {
+                "1": "2014-05-11",
+                "2": "2014-05-18",
+                "3": "2014-05-25",
+                "4": "2014-06-01",
+                "5": "2014-06-08",
+                "6": "2014-06-15",
+                "7": "2014-06-22",
+                "8": "2014-06-29"
+            },
+            "2": {
+                "1": "2015-05-03",
+                "2": "2015-05-10",
+                "3": "2015-05-17",
+                "4": "2015-05-24",
+                "5": "2015-05-31",
+                "6": "2015-06-07",
+                "7": "2015-06-14",
+                "8": "2015-06-21",
+                "9": "2015-06-28",
+                "10": "2015-07-05"
+            },
+            "3": {
+                "1": "2016-05-01",
+                "2": "2016-05-08",
+                "3": "2016-05-15",
+                "4": "2016-05-22",
+                "5": "2016-05-29",
+                "6": "2016-06-05",
+                "7": "2016-06-12",
+                "8": "2016-06-19",
+                "9": "2016-06-19"
             }
         },
         "viendo_con_alguien": false
