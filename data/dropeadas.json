@@ -1862,6 +1862,76 @@
         "viendo_con_alguien": false
     },
     {
+        "id": 364,
+        "titulo": "Konosuba!",
+        "anio": 2016,
+        "visto_en": 2026,
+        "temporada": 1,
+        "capitulo": 7,
+        "pendiente": true,
+        "nota": null,
+        "tvdb_id": 303867,
+        "imdb_id": "tt5370118",
+        "acumulados": 30,
+        "image_url": "https://artworks.thetvdb.com/banners/series/303867/posters/5fb229b701b3a.jpg",
+        "poster_path": "posters/303867_Konosuba.jpg",
+        "notas": null,
+        "estado_final": "Ended",
+        "duracion_media": 25,
+        "capitulos_por_temporada": {
+            "1": 10,
+            "2": 10,
+            "3": 11
+        },
+        "created_at": "2026-09-25T14:36:41.263084+00:00",
+        "estado": "dropeadas",
+        "proxima_fecha": null,
+        "rewatch": null,
+        "veces": null,
+        "slow_mode": true,
+        "ultimo_capitulo_visto_en": "2026-12-01T10:10:40.828+00:00",
+        "fechas_episodios": {
+            "1": {
+                "1": "2016-01-14",
+                "2": "2016-01-21",
+                "3": "2016-01-28",
+                "4": "2016-02-04",
+                "5": "2016-02-11",
+                "6": "2016-02-18",
+                "7": "2016-02-25",
+                "8": "2016-03-03",
+                "9": "2016-03-10",
+                "10": "2016-03-17"
+            },
+            "2": {
+                "1": "2017-01-12",
+                "2": "2017-01-19",
+                "3": "2017-01-26",
+                "4": "2017-02-02",
+                "5": "2017-02-09",
+                "6": "2017-02-16",
+                "7": "2017-02-23",
+                "8": "2017-03-02",
+                "9": "2017-03-09",
+                "10": "2017-03-16"
+            },
+            "3": {
+                "1": "2024-04-10",
+                "2": "2024-04-17",
+                "3": "2024-04-24",
+                "4": "2024-05-01",
+                "5": "2024-05-08",
+                "6": "2024-05-15",
+                "7": "2024-05-22",
+                "8": "2024-05-29",
+                "9": "2024-06-05",
+                "10": "2024-06-12",
+                "11": "2024-06-19"
+            }
+        },
+        "viendo_con_alguien": false
+    },
+    {
         "id": 368,
         "titulo": "Dragon Ball Super: Beerus",
         "anio": 2026,
